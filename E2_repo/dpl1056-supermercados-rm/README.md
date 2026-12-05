@@ -1,0 +1,74 @@
+# Salud de Chile y supermercados de la Región Metropolitana
+
+**Big Idea P1.** Para el Gobierno Regional, que Chile obtenga más años de vida de los que predice su gasto en salud implica proteger la atención primaria que explica ese rendimiento, porque perder esa eficiencia costaría años de vida que el mayor ingreso no compensa.
+
+**Big Idea P2.** Para el Gobierno Regional, que cuatro grupos empresariales concentren la mayor parte de los supermercados implica vigilar la competencia local y apoyar alternativas de abastecimiento de barrio donde la oferta esté más espaciada, porque el acceso a alimentos a precios competitivos depende de la cercanía y de la competencia.
+
+Análisis para el Gobierno Regional Metropolitano · DPL1056 · GRUPO 3
+
+## 1. Título y Big Idea
+
+Este repositorio responde dos preguntas con datos abiertos. La primera mira a Chile frente al mundo (Banco Mundial). La segunda mira cómo se distribuyen los supermercados dentro de la Región Metropolitana (OpenStreetMap). Las dos Big Ideas de arriba resumen lo que la contraparte debería hacer con los resultados.
+
+## 2. Preguntas
+
+| | Pregunta | Fuente |
+|---|---|---|
+| **P1** | ¿Logra Chile más años de vida que las economías con un ingreso y un gasto en salud similares, y se mantuvo esa ventaja frente a América Latina entre 2000 y hoy? | Banco Mundial · WDI |
+| **P2** | ¿Está la oferta de supermercados de la Región Metropolitana concentrada en pocos grupos empresariales y en pocas zonas de la ciudad? | OpenStreetMap · `shop=supermarket` |
+
+## 3. Hallazgos
+
+### Hallazgo 1 · Con su gasto en salud, Chile vive 3,1 años más de lo que predice la tendencia mundial
+
+![Gráfico B2: Chile queda 3,1 años sobre la tendencia mundial de esperanza de vida según el gasto en salud, por encima del 77 % de las economías](figures/b2_relacion.png)
+
+### Hallazgo 2 · La ventaja de Chile sobre la mediana latinoamericana se amplió: de 5,0 años en 2000 a 6,0 en 2024
+
+![Gráfico B3, 2000–2024: la brecha de esperanza de vida entre Chile y la mediana de América Latina sube de 5,0 a 6,0 años](figures/b3_evolucion.png)
+
+### Hallazgo 3 · Cuatro grupos controlan el 66 % de los supermercados de la RM (HHI 1.299, moderadamente concentrado) y el vecino más cercano está a 323 m en el centro y a 437 m en la periferia
+
+![Mapa de densidad y gráfico de barras B5: Walmart, SMU, Cencosud y Falabella suman el 66 % de los 606 supermercados de la RM, con un HHI de 1.299](figures/b5_geoespacial.png)
+
+Los otros dos gráficos están en el notebook y en `figures/`:
+- **B1** (`figures/b1_distribucion.png`): Chile (81,2 años) queda en la mitad inferior de las economías de ingreso alto: supera solo al 44 % (2023).
+- **B4** (`figures/b4_interactiva.html`, interactivo): Entre 2000 y 2024, Chile avanza con el ingreso y termina en el puesto 2 de 37 economías latinoamericanas en esperanza de vida.
+
+## 4. Cómo reproducir
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Favio-Richar/dpl1056-supermercados-rm/blob/main/notebooks/e1_analisis.ipynb)
+
+1. Abra el notebook con la insignia de Colab, o clone el repositorio:
+   `git clone https://github.com/Favio-Richar/dpl1056-supermercados-rm.git`
+2. Instale las dependencias (Python 3.10 o superior): `pip install -r requirements.txt`
+   Las dependencias son `matplotlib==3.11.2`, `numpy==2.4.1`, `pandas==3.0.0`, `plotly==7.2.0`, `requests==2.32.5`, `scipy==1.18.1`, `seaborn==0.13.2`.
+3. Ejecute `notebooks/e1_analisis.ipynb` de principio a fin. El notebook descarga los datos de las APIs del Banco Mundial y de Overpass, los guarda en la caché `datos/` y exporta las figuras a `figures/`.
+
+Si las APIs no responden, usar los respaldos de data/.
+
+## 5. Estructura
+
+| Carpeta o archivo | Contenido |
+|---|---|
+| `notebooks/` | `e1_analisis.ipynb`: el notebook del análisis (sin salidas), con carga de datos, limpieza, los cinco gráficos B1–B5 y los hallazgos. |
+| `figures/` | Los gráficos exportados por el notebook: `b1_distribucion.png`, `b2_relacion.png`, `b3_evolucion.png`, `b5_geoespacial.png` y `b4_interactiva.html`. |
+| `data/` | Respaldos CSV de las dos APIs (`wdi_global_respaldo.csv` y `osm_rm_respaldo.csv`), con un `README.md` que indica la fuente, la licencia y la fecha de descarga. |
+| `requirements.txt` | Versiones exactas de las bibliotecas usadas. |
+| `LICENSE` | Licencia MIT del código. |
+| `.gitignore` | Excluye la caché de las APIs, el entorno virtual, archivos de Jupyter y secretos. |
+
+## 6. Fuentes y licencias
+
+- **Banco Mundial, World Development Indicators** (API v2): licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **© colaboradores de OpenStreetMap**, vía API de Overpass: licencia [ODbL](https://opendatacommons.org/licenses/odbl/).
+- **Código**: licencia MIT (ver `LICENSE`).
+
+## 7. Equipo, contribuciones y uso de IA
+
+| Integrante | Usuario GitHub | Rol | Pull requests principales |
+|---|---|---|---|
+| Favio Jiménez | Favio-Richar | Estructura del repositorio, notebook, datos y figuras | PR numero por completar |
+| Roberto Muñoz Velazco | USUARIO COMPAÑERO | README, refactorización a `src/` y revisión | PR numero por completar |
+
+**Uso de IA.** Se usó Claude (Anthropic) para estructurar el notebook, redactar textos y revisar código; el equipo revisó y validó cada decisión.
