@@ -1,0 +1,25 @@
+[project]
+name = "electricidad-limpia-chile"
+version = "2.0.0"
+description = "Pipeline que descarga datos del Banco Mundial y publica un informe sobre electricidad limpia en Chile"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["config", "datos", "figuras", "historia", "pagina", "pipeline"]
+
+[tool.ruff.lint.per-file-ignores]
+# La plantilla HTML de la página contiene párrafos completos: cortarlos empeora su lectura.
+"src/pagina.py" = ["E501"]
