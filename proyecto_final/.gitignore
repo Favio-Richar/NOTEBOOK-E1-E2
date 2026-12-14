@@ -1,0 +1,16 @@
+# Caché de descargas de la API (se regenera en cada ejecución)
+data/cache/
+
+# Página generada por el pipeline (la publica GitHub Actions)
+site/
+
+# Secretos y entorno local
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Guía interna de entrega del equipo (solo local)
+docs/GUIA_DE_ENTREGA.md
