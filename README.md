@@ -32,6 +32,7 @@ Este repositorio responde dos preguntas con datos abiertos. La primera mira a Ch
 ![Mapa de densidad y gráfico de barras B5: Walmart, SMU, Cencosud y Falabella suman el 66 % de los 606 supermercados de la RM, con un HHI de 1.299](figures/b5_geoespacial.png)
 
 Los otros dos gráficos están en el notebook y en `figures/`:
+
 - **B1** (`figures/b1_distribucion.png`): Chile (81,2 años) queda en la mitad inferior de las economías de ingreso alto: supera solo al 44 % (2023).
 - **B4** (`figures/b4_interactiva.html`, interactivo): Entre 2000 y 2024, Chile avanza con el ingreso y termina en el puesto 2 de 37 economías latinoamericanas en esperanza de vida.
 
@@ -39,13 +40,39 @@ Los otros dos gráficos están en el notebook y en `figures/`:
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Favio-Richar/NOTEBOOK-E1-E2/blob/main/notebooks/e1_analisis.ipynb)
 
-1. Abra el notebook con la insignia de Colab, o clone el repositorio:
-   `git clone https://github.com/Favio-Richar/NOTEBOOK-E1-E2.git`
-2. Instale las dependencias (Python 3.10 o superior): `pip install -r requirements.txt`
-   Las dependencias son `matplotlib==3.11.2`, `numpy==2.4.1`, `pandas==3.0.0`, `plotly==7.2.0`, `requests==2.32.5`, `scipy==1.18.1`, `seaborn==0.13.2`.
-3. Ejecute `notebooks/e1_analisis.ipynb` de principio a fin. El notebook descarga los datos de las APIs del Banco Mundial y de Overpass, los guarda en la caché `datos/` y exporta las figuras a `figures/`.
+Las dependencias analíticas están fijadas en `requirements.txt`: `matplotlib==3.11.2`, `numpy==2.4.1`, `pandas==3.0.0`, `plotly==7.2.0`, `requests==2.32.5`, `scipy==1.18.1` y `seaborn==0.13.2`.
 
-Si las APIs no responden, el notebook lee los respaldos de `data/` (en Colab, desde su URL raw de GitHub), sin subir archivos a mano.
+### Ejecución en Google Colab
+
+Abra el notebook mediante la insignia de Colab y ejecute todas las celdas en orden.
+
+### Ejecución local en Windows con VS Code
+
+Se requiere Git, Python 3.12 y las extensiones Python y Jupyter de VS Code.
+
+1. Clone el repositorio y entre a la carpeta del proyecto:
+
+   ```powershell
+   git clone https://github.com/Favio-Richar/NOTEBOOK-E1-E2.git
+   cd NOTEBOOK-E1-E2
+   ```
+
+2. Cree un entorno virtual e instale las dependencias declaradas:
+
+   ```powershell
+   py -3.12 -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   ```
+
+3. Abra `notebooks/e1_analisis.ipynb` en VS Code y seleccione el intérprete de `.venv` como kernel. Si VS Code solicita soporte de kernel, instale `ipykernel` en ese entorno:
+
+   ```powershell
+   .\.venv\Scripts\python.exe -m pip install ipykernel
+   ```
+
+4. Ejecute las celdas en orden con **Run All**. Se requiere conexión a internet para consultar las APIs del Banco Mundial y de Overpass; el notebook guarda la caché en `datos/` y exporta los gráficos en `figures/`.
+
+Si las APIs no responden, el notebook lee los respaldos de `data/` (en Colab, desde su URL raw de GitHub), sin subir archivos a mano. Las funciones reutilizables del análisis están en `src/e1_utils.py`.
 
 ## 5. Estructura
 
@@ -54,6 +81,7 @@ Si las APIs no responden, el notebook lee los respaldos de `data/` (en Colab, de
 | `notebooks/` | `e1_analisis.ipynb`: el notebook del análisis (sin salidas), con carga de datos, limpieza, los cinco gráficos B1–B5 y los hallazgos. |
 | `figures/` | Los gráficos exportados por el notebook: `b1_distribucion.png`, `b2_relacion.png`, `b3_evolucion.png`, `b5_geoespacial.png` y `b4_interactiva.html`. |
 | `data/` | Respaldos CSV de las dos APIs (`wdi_global_respaldo.csv` y `osm_rm_respaldo.csv`), con un `README.md` que indica la fuente, la licencia y la fecha de descarga. |
+| `src/` | `e1_utils.py`: funciones reutilizables para formato numérico, normalización, proyección, HHI y distancias. |
 | `requirements.txt` | Versiones exactas de las bibliotecas usadas. |
 | `LICENSE` | Licencia MIT del código. |
 | `.gitignore` | Excluye la caché de las APIs, el entorno virtual, archivos de Jupyter y secretos. |
@@ -68,7 +96,6 @@ Si las APIs no responden, el notebook lee los respaldos de `data/` (en Colab, de
 
 | Integrante | Usuario GitHub | Rol | Pull requests principales |
 |---|---|---|---|
-| Favio Jiménez | Favio-Richar | Estructura del repositorio, notebook, datos y figuras | PR numero por completar |
-| Roberto Muñoz Velazco | USUARIO COMPAÑERO | README, refactorización a `src/` y revisión | PR numero por completar |
-
-**Uso de IA.** Se usó Claude (Anthropic) para estructurar el notebook, redactar textos y revisar código; el equipo revisó y validó cada decisión.
+| Favio Jiménez | Favio-Richar | Estructura del repositorio, notebook, datos y figuras | [#2](https://github.com/Favio-Richar/NOTEBOOK-E1-E2/pull/2), [#4](https://github.com/Favio-Richar/NOTEBOOK-E1-E2/pull/4) |
+| Roberto Muñoz Velasco | Consultor2026 | README, refactorización a `src/` y revisión | [#6](https://github.com/Favio-Richar/NOTEBOOK-E1-E2/pull/6) |
+... (2 líneas restantes)
