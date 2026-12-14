@@ -45,7 +45,7 @@ Los otros dos gráficos están en el notebook y en `figures/`:
    Las dependencias son `matplotlib==3.11.2`, `numpy==2.4.1`, `pandas==3.0.0`, `plotly==7.2.0`, `requests==2.32.5`, `scipy==1.18.1`, `seaborn==0.13.2`.
 3. Ejecute `notebooks/e1_analisis.ipynb` de principio a fin. El notebook descarga los datos de las APIs del Banco Mundial y de Overpass, los guarda en la caché `datos/` y exporta las figuras a `figures/`.
 
-Si las APIs no responden, usar los respaldos de data/.
+Si las APIs no responden, usar los respaldos de `data/`. Las funciones reutilizables del análisis están en `src/e1_utils.py`.
 
 ## 5. Estructura
 
