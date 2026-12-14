@@ -69,7 +69,7 @@ Si las APIs no responden, usar los respaldos de `data/`. Las funciones reutiliza
 
 | Integrante | Usuario GitHub | Rol | Pull requests principales |
 |---|---|---|---|
-| Favio Jiménez | Favio-Richar | Estructura del repositorio, notebook, datos y figuras | PR numero por completar |
-| Roberto Muñoz Velazco | Consultor2026 | README, refactorización a `src/` y revisión | PR numero por completar |
+| Favio Jiménez | Favio-Richar | Estructura del repositorio, notebook, datos y figuras | [#2](https://github.com/Favio-Richar/NOTEBOOK-E1-E2/pull/2), [#4](https://github.com/Favio-Richar/NOTEBOOK-E1-E2/pull/4) |
+| Roberto Muñoz Velazco | Consultor2026 | README, refactorización a `src/` y revisión | Pendiente de crear |
 
 **Uso de IA.** Se usó Claude (Anthropic) para estructurar el notebook, redactar textos y revisar código; el equipo revisó y validó cada decisión.
