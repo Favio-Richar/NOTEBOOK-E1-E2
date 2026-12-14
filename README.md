@@ -37,7 +37,7 @@ Los otros dos gráficos están en el notebook y en `figures/`:
 
 ## 4. Cómo reproducir
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Favio-Richar/NOTEBOOK-E1-E2/blob/refactor/funciones-src/E2_repo/dpl1056-supermercados-rm/notebooks/e1_analisis.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Favio-Richar/NOTEBOOK-E1-E2/blob/refactor/funciones-src/notebooks/e1_analisis.ipynb)
 
 Las dependencias analíticas están fijadas en `requirements.txt`: `matplotlib==3.11.2`, `numpy==2.4.1`, `pandas==3.0.0`, `plotly==7.2.0`, `requests==2.32.5`, `scipy==1.18.1` y `seaborn==0.13.2`.
 
@@ -48,7 +48,7 @@ Se requiere Git, Python 3.12 y las extensiones Python y Jupyter de VS Code.
 1. Clone la rama del trabajo y entre a la carpeta del proyecto:
    ```powershell
    git clone --branch refactor/funciones-src https://github.com/Favio-Richar/NOTEBOOK-E1-E2.git
-   cd NOTEBOOK-E1-E2\E2_repo\dpl1056-supermercados-rm
+   cd NOTEBOOK-E1-E2
    ```
 2. Cree un entorno virtual e instale las dependencias declaradas:
    ```powershell
@@ -86,6 +86,6 @@ Si las APIs no responden, usar los respaldos de `data/`. Las funciones reutiliza
 | Integrante | Usuario GitHub | Rol | Pull requests principales |
 |---|---|---|---|
 | Favio Jiménez | Favio-Richar | Estructura del repositorio, notebook, datos y figuras | [#2](https://github.com/Favio-Richar/NOTEBOOK-E1-E2/pull/2), [#4](https://github.com/Favio-Richar/NOTEBOOK-E1-E2/pull/4) |
-| Roberto Muñoz Velazco | Consultor2026 | README, refactorización a `src/` y revisión | Pendiente de crear |
+| Roberto Muñoz Velazco | Consultor2026 | README, refactorización a `src/` y revisión | [#6](https://github.com/Favio-Richar/NOTEBOOK-E1-E2/pull/6) |
 
 **Uso de IA.** Se usó Claude (Anthropic) para estructurar el notebook, redactar textos y revisar código; el equipo revisó esos aportes. GitHub Copilot en VS Code apoyó la extracción de funciones a `src/e1_utils.py`, el cambio de imports, la configuración para localizar el módulo localmente y en Colab, y la documentación de ejecución. Como revisión humana, el integrante examinó y aprobó el diff del módulo antes del primer commit y confirmó la identidad de Git. Con Copilot se compararon las funciones extraídas con las del notebook, se comprobó el JSON y la sintaxis de sus 18 celdas de código y se verificó la detección local de `src/`. No se ejecutó el notebook completo ni se revalidaron las cifras: esa prueba queda pendiente, pues no se instalaron las dependencias.
