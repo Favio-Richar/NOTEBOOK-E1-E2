@@ -1,21 +1,17 @@
 # Caché de las APIs: se regenera al ejecutar el notebook
-
 datos/
 
 # Jupyter y Python
-
 .ipynb_checkpoints/
-
-pycache/
+__pycache__/
 
 # Secretos y configuración local
-
 .env
 
+# Entorno virtual
+.venv/
+
 # Archivos del sistema operativo
-
 .DS_Store
-
 Thumbs.db
-
 desktop.ini
