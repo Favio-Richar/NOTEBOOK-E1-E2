@@ -38,8 +38,8 @@ code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-siz
   gap: 1rem; padding-block: 0.7rem; }
 .marca { display: inline-flex; align-items: center; gap: 0.55rem; font-weight: 700;
   color: var(--texto); text-decoration: none; letter-spacing: -0.01em; margin: 0; }
-.marca-icono { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px;
-  background: var(--azul); color: #fff; font-size: 15px; }
+.marca-icono { flex: none; width: 24px; height: 24px; color: var(--azul); }
+.marca-punto { fill: var(--aqua); }
 .actualizado { margin: 0; font-size: 0.82rem; color: var(--texto-2); display: flex;
   align-items: center; gap: 0.45rem; white-space: nowrap; }
 .punto { width: 8px; height: 8px; border-radius: 50%; background: var(--aqua);
@@ -131,6 +131,7 @@ tbody tr:last-child td { border-bottom: 0; }
 /* Pie */
 .pie { background: #0f1720; color: #c9d1d9; padding-block: 2.5rem; }
 .pie .marca { color: #fff; }
+.pie .marca-icono { color: #9dc8f7; }
 .pie .nota { color: #9aa4ae; margin: 0.3rem 0; }
 .pie code { background: #1d2733; color: #c9d1d9; }
 .pie-interior { display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }

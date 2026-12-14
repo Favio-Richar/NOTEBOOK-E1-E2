@@ -22,6 +22,15 @@ log = logging.getLogger(__name__)
 
 PLANTILLAS = Path(__file__).resolve().parent / "plantillas"
 URL_REPO = "https://github.com/grupo3-dpl1056/NOTEBOOK-E1-E2"
+
+# Marca: eje y línea de tendencia de trazo fino; el punto final usa el color de lo limpio.
+ICONO_MARCA = (
+    '<svg class="marca-icono" viewBox="0 0 24 24" width="24" height="24" fill="none" '
+    'stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" '
+    'aria-hidden="true" focusable="false">'
+    '<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/>'
+    '<circle class="marca-punto" cx="19" cy="8" r="1.9" stroke="none"/></svg>'
+)
 URL_CODIGO = f"{URL_REPO}/tree/main/proyecto_final"
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
@@ -215,7 +224,7 @@ def generar_pagina(
 <meta property="og:description" content="{_e(h.big_idea)}">
 <meta property="og:image" content="figuras/2_tendencia.png">
 <meta name="theme-color" content="#0e3d7e">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23257de0'/%3E%3Cpath d='M18 4 9 18h6l-2 10 10-15h-6z' fill='white'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23257de0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 3v18h18'/%3E%3Cpath d='M7 15l4-4 3 3 5-6'/%3E%3Ccircle cx='19' cy='8' r='2' fill='%2300b894' stroke='none'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
@@ -223,7 +232,7 @@ def generar_pagina(
 <header class="barra">
   <div class="contenedor barra-interior">
     <a class="marca" href="#inicio" aria-label="Inicio">
-      <span class="marca-icono" aria-hidden="true">⚡</span>
+      {ICONO_MARCA}
       <span>Observatorio de Electricidad Limpia</span>
     </a>
     <p class="actualizado"><span class="punto" aria-hidden="true"></span>Actualizado el {_e(fecha_larga(momento))}</p>
@@ -328,7 +337,7 @@ def generar_pagina(
 <footer class="pie">
   <div class="contenedor pie-interior">
     <div>
-      <p class="marca"><span class="marca-icono" aria-hidden="true">⚡</span> Observatorio de Electricidad Limpia</p>
+      <p class="marca">{ICONO_MARCA} Observatorio de Electricidad Limpia</p>
       <p class="nota">Proyecto Integrador DPL1056 · Grupo 3 · Favio Jiménez y Consultor2026.</p>
       <p class="nota">Página generada automáticamente por <code>src/pipeline.py</code> el {_e(momento.strftime('%d-%m-%Y %H:%M'))} ({_e(momento.tzname() or 'UTC')}).</p>
     </div>
