@@ -37,13 +37,29 @@ Los otros dos gráficos están en el notebook y en `figures/`:
 
 ## 4. Cómo reproducir
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Favio-Richar/dpl1056-supermercados-rm/blob/main/notebooks/e1_analisis.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Favio-Richar/NOTEBOOK-E1-E2/blob/refactor/funciones-src/E2_repo/dpl1056-supermercados-rm/notebooks/e1_analisis.ipynb)
 
-1. Abra el notebook con la insignia de Colab, o clone el repositorio:
-   `git clone https://github.com/Favio-Richar/dpl1056-supermercados-rm.git`
-2. Instale las dependencias (Python 3.10 o superior): `pip install -r requirements.txt`
-   Las dependencias son `matplotlib==3.11.2`, `numpy==2.4.1`, `pandas==3.0.0`, `plotly==7.2.0`, `requests==2.32.5`, `scipy==1.18.1`, `seaborn==0.13.2`.
-3. Ejecute `notebooks/e1_analisis.ipynb` de principio a fin. El notebook descarga los datos de las APIs del Banco Mundial y de Overpass, los guarda en la caché `datos/` y exporta las figuras a `figures/`.
+Las dependencias analíticas están fijadas en `requirements.txt`: `matplotlib==3.11.2`, `numpy==2.4.1`, `pandas==3.0.0`, `plotly==7.2.0`, `requests==2.32.5`, `scipy==1.18.1` y `seaborn==0.13.2`.
+
+### Ejecución local en Windows con VS Code
+
+Se requiere Git, Python 3.12 y las extensiones Python y Jupyter de VS Code.
+
+1. Clone la rama del trabajo y entre a la carpeta del proyecto:
+   ```powershell
+   git clone --branch refactor/funciones-src https://github.com/Favio-Richar/NOTEBOOK-E1-E2.git
+   cd NOTEBOOK-E1-E2\E2_repo\dpl1056-supermercados-rm
+   ```
+2. Cree un entorno virtual e instale las dependencias declaradas:
+   ```powershell
+   py -3.12 -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   ```
+3. Abra `notebooks/e1_analisis.ipynb` en VS Code y seleccione el intérprete de `.venv` como kernel. Si VS Code solicita soporte de kernel, instale `ipykernel` en ese entorno:
+   ```powershell
+   .\.venv\Scripts\python.exe -m pip install ipykernel
+   ```
+4. Ejecute las celdas en orden con **Run All**. Se requiere conexión a internet para consultar las APIs; el notebook guarda la caché en `datos/` y exporta los gráficos en `figures/`.
 
 Si las APIs no responden, usar los respaldos de `data/`. Las funciones reutilizables del análisis están en `src/e1_utils.py`.
 
