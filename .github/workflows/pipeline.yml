@@ -1,0 +1,65 @@
+# Proyecto Integrador · pipeline de electricidad limpia (carpeta proyecto_final/).
+# - En cada pull request: ruff, pytest y una ejecución de prueba del pipeline.
+# - En cada cambio a main, todos los días y a mano: además publica site/ en GitHub Pages.
+name: pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 12 * * *"   # todos los días 12:00 UTC (09:00 en Chile continental)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: proyecto_final
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      publicar: ${{ steps.existe.outputs.publicar }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: proyecto_final/requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Estilo y errores (ruff)
+        run: ruff check .
+      - name: Pruebas (pytest)
+        run: pytest
+      - name: ¿Existe el pipeline?
+        id: existe
+        run: |
+          if [ -f src/pipeline.py ]; then echo "publicar=true" >> "$GITHUB_OUTPUT"; else echo "publicar=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Pipeline
+        if: steps.existe.outputs.publicar == 'true'
+        run: python src/pipeline.py --salida site
+      - uses: actions/upload-pages-artifact@v4
+        if: steps.existe.outputs.publicar == 'true'
+        with:
+          path: proyecto_final/site
+
+  deploy:
+    if: github.event_name != 'pull_request' && needs.build.outputs.publicar == 'true'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
