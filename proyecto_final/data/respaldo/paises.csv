@@ -1,0 +1,297 @@
+iso3,nombre,region,es_agregado
+ABW,Aruba,LCN,False
+AFE,Africa Eastern and Southern,NA,True
+AFG,Afghanistan,MEA,False
+AFR,Africa,NA,True
+AFW,Africa Western and Central,NA,True
+AGO,Angola,SSF,False
+ALB,Albania,ECS,False
+AND,Andorra,ECS,False
+ARB,Arab World,NA,True
+ARE,United Arab Emirates,MEA,False
+ARG,Argentina,LCN,False
+ARM,Armenia,ECS,False
+ASM,American Samoa,EAS,False
+ATG,Antigua and Barbuda,LCN,False
+AUS,Australia,EAS,False
+AUT,Austria,ECS,False
+AZE,Azerbaijan,ECS,False
+BDI,Burundi,SSF,False
+BEA,East Asia & Pacific (IBRD-only countries),NA,True
+BEC,Europe & Central Asia (IBRD-only countries),NA,True
+BEL,Belgium,ECS,False
+BEN,Benin,SSF,False
+BFA,Burkina Faso,SSF,False
+BGD,Bangladesh,SAS,False
+BGR,Bulgaria,ECS,False
+BHI,IBRD countries classified as high income,NA,True
+BHR,Bahrain,MEA,False
+BHS,"Bahamas, The",LCN,False
+BIH,Bosnia and Herzegovina,ECS,False
+BLA,Latin America & the Caribbean (IBRD-only countries),NA,True
+BLR,Belarus,ECS,False
+BLZ,Belize,LCN,False
+BMN,"Middle East, North Africa, Afghanistan & Pakistan (IBRD only)",NA,True
+BMU,Bermuda,NAC,False
+BOL,Bolivia,LCN,False
+BRA,Brazil,LCN,False
+BRB,Barbados,LCN,False
+BRN,Brunei Darussalam,EAS,False
+BSS,Sub-Saharan Africa (IBRD-only countries),NA,True
+BTN,Bhutan,SAS,False
+BWA,Botswana,SSF,False
+CAA,Sub-Saharan Africa (IFC classification),NA,True
+CAF,Central African Republic,SSF,False
+CAN,Canada,NAC,False
+CEA,East Asia and the Pacific (IFC classification),NA,True
+CEB,Central Europe and the Baltics,NA,True
+CEU,Europe and Central Asia (IFC classification),NA,True
+CHE,Switzerland,ECS,False
+CHI,Channel Islands,ECS,False
+CHL,Chile,LCN,False
+CHN,China,EAS,False
+CIV,Cote d'Ivoire,SSF,False
+CLA,Latin America and the Caribbean (IFC classification),NA,True
+CME,Middle East and North Africa (IFC classification),NA,True
+CMR,Cameroon,SSF,False
+COD,"Congo, Dem. Rep.",SSF,False
+COG,"Congo, Rep.",SSF,False
+COL,Colombia,LCN,False
+COM,Comoros,SSF,False
+CPV,Cabo Verde,SSF,False
+CRI,Costa Rica,LCN,False
+CSA,South Asia (IFC classification),NA,True
+CSS,Caribbean small states,NA,True
+CUB,Cuba,LCN,False
+CUW,Curacao,LCN,False
+CYM,Cayman Islands,LCN,False
+CYP,Cyprus,ECS,False
+CZE,Czechia,ECS,False
+DEA,East Asia & Pacific (IDA-eligible countries),NA,True
+DEC,Europe & Central Asia (IDA-eligible countries),NA,True
+DEU,Germany,ECS,False
+DJI,Djibouti,MEA,False
+DLA,Latin America & the Caribbean (IDA-eligible countries),NA,True
+DMA,Dominica,LCN,False
+DMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA total)",NA,True
+DNK,Denmark,ECS,False
+DNS,IDA countries in Sub-Saharan Africa not classified as fragile situations ,NA,True
+DOM,Dominican Republic,LCN,False
+DSA,South Asia (IDA-eligible countries),NA,True
+DSF,IDA countries in Sub-Saharan Africa classified as fragile situations ,NA,True
+DSS,Sub-Saharan Africa (IDA-eligible countries),NA,True
+DZA,Algeria,MEA,False
+EAP,East Asia & Pacific (excluding high income),NA,True
+EAR,Early-demographic dividend,NA,True
+EAS,East Asia & Pacific,NA,True
+ECA,Europe & Central Asia (excluding high income),NA,True
+ECS,Europe & Central Asia,NA,True
+ECU,Ecuador,LCN,False
+EGY,"Egypt, Arab Rep.",MEA,False
+EMU,Euro area,NA,True
+ERI,Eritrea,SSF,False
+ESP,Spain,ECS,False
+EST,Estonia,ECS,False
+ETH,Ethiopia,SSF,False
+EUU,European Union,NA,True
+FCV,"Fragility, Conflict, and Violence (FCV) situations",NA,True
+FIN,Finland,ECS,False
+FJI,Fiji,EAS,False
+FRA,France,ECS,False
+FRO,Faroe Islands,ECS,False
+FSM,"Micronesia, Fed. Sts.",EAS,False
+FXS,"IDA countries classified as fragile situations, excluding Sub-Saharan Africa",NA,True
+GAB,Gabon,SSF,False
+GBR,United Kingdom,ECS,False
+GEO,Georgia,ECS,False
+GHA,Ghana,SSF,False
+GIB,Gibraltar,ECS,False
+GIN,Guinea,SSF,False
+GMB,"Gambia, The",SSF,False
+GNB,Guinea-Bissau,SSF,False
+GNQ,Equatorial Guinea,SSF,False
+GRC,Greece,ECS,False
+GRD,Grenada,LCN,False
+GRL,Greenland,ECS,False
+GTM,Guatemala,LCN,False
+GUM,Guam,EAS,False
+GUY,Guyana,LCN,False
+HIC,High income,NA,True
+HKG,"Hong Kong SAR, China",EAS,False
+HND,Honduras,LCN,False
+HPC,Heavily indebted poor countries (HIPC),NA,True
+HRV,Croatia,ECS,False
+HTI,Haiti,LCN,False
+HUN,Hungary,ECS,False
+IBB,"IBRD, including blend",NA,True
+IBD,IBRD only,NA,True
+IBT,IDA & IBRD total,NA,True
+IDA,IDA total,NA,True
+IDB,IDA blend,NA,True
+IDN,Indonesia,EAS,False
+IDX,IDA only,NA,True
+IMN,Isle of Man,ECS,False
+IND,India,SAS,False
+INX,Not classified,NA,True
+IRL,Ireland,ECS,False
+IRN,"Iran, Islamic Rep.",MEA,False
+IRQ,Iraq,MEA,False
+ISL,Iceland,ECS,False
+ISR,Israel,MEA,False
+ITA,Italy,ECS,False
+JAM,Jamaica,LCN,False
+JOR,Jordan,MEA,False
+JPN,Japan,EAS,False
+KAZ,Kazakhstan,ECS,False
+KEN,Kenya,SSF,False
+KGZ,Kyrgyz Republic,ECS,False
+KHM,Cambodia,EAS,False
+KIR,Kiribati,EAS,False
+KNA,St. Kitts and Nevis,LCN,False
+KOR,"Korea, Rep.",EAS,False
+KWT,Kuwait,MEA,False
+LAC,Latin America & Caribbean (excluding high income),NA,True
+LAO,Lao PDR,EAS,False
+LBN,Lebanon,MEA,False
+LBR,Liberia,SSF,False
+LBY,Libya,MEA,False
+LCA,St. Lucia,LCN,False
+LCN,Latin America & Caribbean ,NA,True
+LDC,Least developed countries: UN classification,NA,True
+LIC,Low income,NA,True
+LIE,Liechtenstein,ECS,False
+LKA,Sri Lanka,SAS,False
+LMC,Lower middle income,NA,True
+LMY,Low & middle income,NA,True
+LSO,Lesotho,SSF,False
+LTE,Late-demographic dividend,NA,True
+LTU,Lithuania,ECS,False
+LUX,Luxembourg,ECS,False
+LVA,Latvia,ECS,False
+MAC,"Macao SAR, China",EAS,False
+MAF,St. Martin (French part),LCN,False
+MAR,Morocco,MEA,False
+MCO,Monaco,ECS,False
+MDA,Moldova,ECS,False
+MDE,Middle East (developing only),NA,True
+MDG,Madagascar,SSF,False
+MDV,Maldives,SAS,False
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",NA,True
+MEX,Mexico,LCN,False
+MHL,Marshall Islands,EAS,False
+MIC,Middle income,NA,True
+MKD,North Macedonia,ECS,False
+MLI,Mali,SSF,False
+MLT,Malta,MEA,False
+MMR,Myanmar,EAS,False
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",NA,True
+MNE,Montenegro,ECS,False
+MNG,Mongolia,EAS,False
+MNP,Northern Mariana Islands,EAS,False
+MOZ,Mozambique,SSF,False
+MRT,Mauritania,SSF,False
+MUS,Mauritius,SSF,False
+MWI,Malawi,SSF,False
+MYS,Malaysia,EAS,False
+NAC,North America,NA,True
+NAF,North Africa,NA,True
+NAM,Namibia,SSF,False
+NCL,New Caledonia,EAS,False
+NER,Niger,SSF,False
+NGA,Nigeria,SSF,False
+NIC,Nicaragua,LCN,False
+NLD,Netherlands,ECS,False
+NOR,Norway,ECS,False
+NPL,Nepal,SAS,False
+NRS,Non-resource rich Sub-Saharan Africa countries,NA,True
+NRU,Naoero,EAS,False
+NXS,"IDA countries not classified as fragile situations, excluding Sub-Saharan Africa",NA,True
+NZL,New Zealand,EAS,False
+OED,OECD members,NA,True
+OMN,Oman,MEA,False
+OSS,Other small states,NA,True
+PAK,Pakistan,MEA,False
+PAN,Panama,LCN,False
+PER,Peru,LCN,False
+PHL,Philippines,EAS,False
+PLW,Palau,EAS,False
+PNG,Papua New Guinea,EAS,False
+POL,Poland,ECS,False
+PRE,Pre-demographic dividend,NA,True
+PRI,Puerto Rico (US),LCN,False
+PRK,"Korea, Dem. People's Rep.",EAS,False
+PRT,Portugal,ECS,False
+PRY,Paraguay,LCN,False
+PSE,West Bank and Gaza,MEA,False
+PSS,Pacific island small states,NA,True
+PST,Post-demographic dividend,NA,True
+PYF,French Polynesia,EAS,False
+QAT,Qatar,MEA,False
+ROU,Romania,ECS,False
+RRS,Resource rich Sub-Saharan Africa countries,NA,True
+RUS,Russian Federation,ECS,False
+RWA,Rwanda,SSF,False
+SAS,South Asia,NA,True
+SAU,Saudi Arabia,MEA,False
+SDN,Sudan,SSF,False
+SEN,Senegal,SSF,False
+SGP,Singapore,EAS,False
+SLB,Solomon Islands,EAS,False
+SLE,Sierra Leone,SSF,False
+SLV,El Salvador,LCN,False
+SMR,San Marino,ECS,False
+SOM,"Somalia, Fed. Rep.",SSF,False
+SRB,Serbia,ECS,False
+SSA,Sub-Saharan Africa (excluding high income),NA,True
+SSD,South Sudan,SSF,False
+SSF,Sub-Saharan Africa ,NA,True
+SST,Small states,NA,True
+STP,Sao Tome and Principe,SSF,False
+SUR,Suriname,LCN,False
+SVK,Slovak Republic,ECS,False
+SVN,Slovenia,ECS,False
+SWE,Sweden,ECS,False
+SWZ,Eswatini,SSF,False
+SXM,Sint Maarten (Dutch part),LCN,False
+SXZ,Sub-Saharan Africa excluding South Africa,NA,True
+SYC,Seychelles,SSF,False
+SYR,Syrian Arab Republic,MEA,False
+TCA,Turks and Caicos Islands,LCN,False
+TCD,Chad,SSF,False
+TEA,East Asia & Pacific (IDA & IBRD countries),NA,True
+TEC,Europe & Central Asia (IDA & IBRD countries),NA,True
+TGO,Togo,SSF,False
+THA,Thailand,EAS,False
+TJK,Tajikistan,ECS,False
+TKM,Turkmenistan,ECS,False
+TLA,Latin America & the Caribbean (IDA & IBRD countries),NA,True
+TLS,Timor-Leste,EAS,False
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",NA,True
+TON,Tonga,EAS,False
+TSA,South Asia (IDA & IBRD),NA,True
+TSS,Sub-Saharan Africa (IDA & IBRD countries),NA,True
+TTO,Trinidad and Tobago,LCN,False
+TUN,Tunisia,MEA,False
+TUR,Turkiye,ECS,False
+TUV,Tuvalu,EAS,False
+TZA,Tanzania,SSF,False
+UGA,Uganda,SSF,False
+UKR,Ukraine,ECS,False
+UMC,Upper middle income,NA,True
+URY,Uruguay,LCN,False
+USA,United States,NAC,False
+UZB,Uzbekistan,ECS,False
+VCT,St. Vincent and the Grenadines,LCN,False
+VEN,"Venezuela, RB",LCN,False
+VGB,British Virgin Islands,LCN,False
+VIR,Virgin Islands (U.S.),LCN,False
+VNM,Viet Nam,EAS,False
+VUT,Vanuatu,EAS,False
+WLD,World,NA,True
+WSM,Samoa,EAS,False
+XKX,Kosovo,ECS,False
+XZN,Sub-Saharan Africa excluding South Africa and Nigeria,NA,True
+YEM,"Yemen, Rep.",MEA,False
+ZAF,South Africa,SSF,False
+ZMB,Zambia,SSF,False
+ZWE,Zimbabwe,SSF,False
