@@ -1,6 +1,6 @@
 # Datos de respaldo
 
-Copias de los datos que el notebook descargó de las APIs el 05-12-2026. Se usan solo si las APIs no responden (`USAR_RESPALDO = True` en el notebook).
+Copias de los datos que el notebook descargó de las APIs el 05-12-2026. Se usan solo si las APIs no responden (`USAR_RESPALDO = True` en el notebook). Si el repositorio no está clonado (Colab), el notebook los lee desde `https://raw.githubusercontent.com/Favio-Richar/NOTEBOOK-E1-E2/main/data/`.
 
 | Archivo | Fuente | Licencia | Fecha de descarga |
 |---|---|---|---|

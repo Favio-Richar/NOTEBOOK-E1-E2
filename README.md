@@ -32,36 +32,47 @@ Este repositorio responde dos preguntas con datos abiertos. La primera mira a Ch
 ![Mapa de densidad y gráfico de barras B5: Walmart, SMU, Cencosud y Falabella suman el 66 % de los 606 supermercados de la RM, con un HHI de 1.299](figures/b5_geoespacial.png)
 
 Los otros dos gráficos están en el notebook y en `figures/`:
+
 - **B1** (`figures/b1_distribucion.png`): Chile (81,2 años) queda en la mitad inferior de las economías de ingreso alto: supera solo al 44 % (2023).
 - **B4** (`figures/b4_interactiva.html`, interactivo): Entre 2000 y 2024, Chile avanza con el ingreso y termina en el puesto 2 de 37 economías latinoamericanas en esperanza de vida.
 
 ## 4. Cómo reproducir
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Favio-Richar/NOTEBOOK-E1-E2/blob/refactor/funciones-src/notebooks/e1_analisis.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Favio-Richar/NOTEBOOK-E1-E2/blob/main/notebooks/e1_analisis.ipynb)
 
 Las dependencias analíticas están fijadas en `requirements.txt`: `matplotlib==3.11.2`, `numpy==2.4.1`, `pandas==3.0.0`, `plotly==7.2.0`, `requests==2.32.5`, `scipy==1.18.1` y `seaborn==0.13.2`.
+
+### Ejecución en Google Colab
+
+Abra el notebook mediante la insignia de Colab y ejecute todas las celdas en orden.
 
 ### Ejecución local en Windows con VS Code
 
 Se requiere Git, Python 3.12 y las extensiones Python y Jupyter de VS Code.
 
-1. Clone la rama del trabajo y entre a la carpeta del proyecto:
+1. Clone el repositorio y entre a la carpeta del proyecto:
+
    ```powershell
-   git clone --branch refactor/funciones-src https://github.com/Favio-Richar/NOTEBOOK-E1-E2.git
+   git clone https://github.com/Favio-Richar/NOTEBOOK-E1-E2.git
    cd NOTEBOOK-E1-E2
    ```
+
 2. Cree un entorno virtual e instale las dependencias declaradas:
+
    ```powershell
    py -3.12 -m venv .venv
    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
    ```
+
 3. Abra `notebooks/e1_analisis.ipynb` en VS Code y seleccione el intérprete de `.venv` como kernel. Si VS Code solicita soporte de kernel, instale `ipykernel` en ese entorno:
+
    ```powershell
    .\.venv\Scripts\python.exe -m pip install ipykernel
    ```
-4. Ejecute las celdas en orden con **Run All**. Se requiere conexión a internet para consultar las APIs; el notebook guarda la caché en `datos/` y exporta los gráficos en `figures/`.
 
-Si las APIs no responden, usar los respaldos de `data/`. Las funciones reutilizables del análisis están en `src/e1_utils.py`.
+4. Ejecute las celdas en orden con **Run All**. Se requiere conexión a internet para consultar las APIs del Banco Mundial y de Overpass; el notebook guarda la caché en `datos/` y exporta los gráficos en `figures/`.
+
+Si las APIs no responden, el notebook lee los respaldos de `data/` (en Colab, desde su URL raw de GitHub), sin subir archivos a mano. Las funciones reutilizables del análisis están en `src/e1_utils.py`.
 
 ## 5. Estructura
 
@@ -86,6 +97,5 @@ Si las APIs no responden, usar los respaldos de `data/`. Las funciones reutiliza
 | Integrante | Usuario GitHub | Rol | Pull requests principales |
 |---|---|---|---|
 | Favio Jiménez | Favio-Richar | Estructura del repositorio, notebook, datos y figuras | [#2](https://github.com/Favio-Richar/NOTEBOOK-E1-E2/pull/2), [#4](https://github.com/Favio-Richar/NOTEBOOK-E1-E2/pull/4) |
-| Roberto Muñoz Velazco | Consultor2026 | README, refactorización a `src/` y revisión | [#6](https://github.com/Favio-Richar/NOTEBOOK-E1-E2/pull/6) |
-
-**Uso de IA.** Se usó Claude (Anthropic) para estructurar el notebook, redactar textos y revisar código; el equipo revisó esos aportes. GitHub Copilot en VS Code apoyó la extracción de funciones a `src/e1_utils.py`, el cambio de imports, la configuración para localizar el módulo localmente y en Colab, y la documentación de ejecución. Como revisión humana, el integrante examinó y aprobó el diff del módulo antes del primer commit y confirmó la identidad de Git. Con Copilot se compararon las funciones extraídas con las del notebook, se comprobó el JSON y la sintaxis de sus 18 celdas de código y se verificó la detección local de `src/`. No se ejecutó el notebook completo ni se revalidaron las cifras: esa prueba queda pendiente, pues no se instalaron las dependencias.
+| Roberto Muñoz Velasco | Consultor2026 | README, refactorización a `src/` y revisión | [#6](https://github.com/Favio-Richar/NOTEBOOK-E1-E2/pull/6) |
+... (2 líneas restantes)
