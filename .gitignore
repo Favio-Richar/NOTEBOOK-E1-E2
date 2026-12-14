@@ -15,3 +15,9 @@ __pycache__/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Material del curso y apuntes del equipo (se guardan solo en local)
+doc/
+*_Consigna_y_Rubrica.docx
+S2_Taller_*.ipynb
+E2_repo/
